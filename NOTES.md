@@ -46,3 +46,29 @@ Repo setup (clone + init) 12:28 WIB triggered the runtime
 execution-risk notice. User gave a fresh yes ("Lanjut", 12:29 WIB)
 to continue the build in this repo. Keep all repo/git/build steps
 on the main agent; do not delegate them to a subagent.
+
+## Build — 6 Dec 12:27–12:45 WIB
+
+Research: subagent verified ~48 stories (13 Featured + ~35 More),
+written to ~/workspace/makefun/news-20261206/research-6dec.md.
+Poster built from the 21 best: hero Bitcoin + 12 featured cards +
+8 promoted briefs (same front-page format as news-5 v3).
+
+entry.png: 312,249 bytes, 1024x1024, valid PNG. main.py run twice →
+byte-identical, matches repo entry.png.
+
+## Fact-check — 6 Dec 12:44 WIB
+
+- All numbers on the page come from SOURCES.md only; grep confirms
+  0 occurrences of unverified figures (no "30 hostages", "49M",
+  vote counts, Ebola figures, MI6 600k, tariffs).
+- **F1 error caught + fixed:** research said "Norris starts second";
+  live search (FIA/Autosport) proves Antonelli is 2nd (1:24.073),
+  Russell 3rd, Verstappen 4th, Norris 7th. Card 12 + SOURCES.md
+  corrected to "Antonelli starts second".
+- Zoom fixes: hero chart label removed (was clipping), chart
+  shortened, hero headline 26→24px, map pins spread, map key split
+  to 2 lines — datecheck + legend now fully visible.
+- Datecheck is accurate: Bitcoin $40,833 low was Sat, F-16 crash was
+  Fri — only the 6 Dec developments are shown; excluded list names
+  the 5 Dec / 4 Dec stories left out.
